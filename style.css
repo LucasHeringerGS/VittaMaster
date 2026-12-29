@@ -678,15 +678,17 @@ footer h3, footer h4 {
 /* ==========================================================================
    Responsividade Mobile
    ========================================================================== */
-/* ==========================================================================
-   Responsividade Mobile
-   ========================================================================== */
 @media (max-width: 768px) {
-    /* Ajustes do banner inicial no celular */
+    /* Banner inicial sem foto cortada no telemóvel */
     .hero {
+        background-image: none;
+        background-color: var(--verde-escuro);
         min-height: auto;
         padding: 48px 18px;
-        background-position: 65% center;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(180deg, rgba(23, 63, 50, 0.95), rgba(42, 105, 77, 0.9));
     }
 
     .logo-img {
@@ -710,6 +712,8 @@ footer h3, footer h4 {
         padding: 13px 26px;
         font-size: 1rem;
     }
+
+    /* Ajustes mobile existentes */
     .sobre-grid { grid-template-columns: 1fr; gap: 40px; }
     .sobre-texto { order: 2; }
     .sobre-imagem { order: 1; }
